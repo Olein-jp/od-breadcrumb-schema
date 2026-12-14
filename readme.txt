@@ -1,8 +1,9 @@
 === OD Breadcrumb Schema ===
 Contributors: olein
 Requires at least: 7.0
+Tested up to: 7.2
 Requires PHP: 8.2
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,6 +26,9 @@ WordPress 標準のパンくずブロックに BreadcrumbList の構造化デー
 [GitHub Releases](https://github.com/Olein-jp/od-breadcrumb-schema/releases) の od-breadcrumb-schema.zip を WordPress 管理画面からアップロードして有効化してください。コアのパンくずブロックが配置されている公開ページで動作します。更新時も Releases から ZIP を取得してアップロードしてください。
 
 == Changelog ==
+
+= 0.1.1 =
+* WordPress 7.2 での動作を確認。
 
 = 0.1.0 =
 * コアのパンくずブロックを使うページに BreadcrumbList を追加。

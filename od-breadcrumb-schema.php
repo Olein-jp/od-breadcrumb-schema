@@ -3,7 +3,7 @@
  * Plugin Name: OD Breadcrumb Schema
  * Plugin URI: https://github.com/Olein-jp/od-breadcrumb-schema
  * Description: WordPress 標準のパンくずブロックに BreadcrumbList の構造化データを追加します。
- * Version: 0.1.0
+ * Version: 0.1.1
  * Requires at least: 7.0
  * Requires PHP: 8.2
  * Author: Koji Kuno

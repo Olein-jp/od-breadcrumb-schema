@@ -9,6 +9,6 @@
     "SCRIPT_DEBUG": true
   },
   "autoPort": true,
-  "core": "WordPress/WordPress#7.0",
+  "core": "https://wordpress.org/wordpress-7.2.zip",
   "testsEnvironment": false
 }

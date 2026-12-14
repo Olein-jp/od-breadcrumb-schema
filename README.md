@@ -38,7 +38,7 @@ WordPress 7.0 のコア描画関数 `render_block_core_breadcrumbs` を使うブ
 
 ## 開発とテスト
 
-開発環境は Docker、Node.js 24 と npm、ホストから PHP の検査を実行する場合は PHP 8.2 以上と Composer 2 を使います。wp-env は WordPress 7.0 と PHP 8.2 に固定しています。
+開発環境は Docker、Node.js 24 と npm、ホストから PHP の検査を実行する場合は PHP 8.2 以上と Composer 2 を使います。wp-env は WordPress 7.2 と PHP 8.2 に固定しています。
 
 ```sh
 npm ci
